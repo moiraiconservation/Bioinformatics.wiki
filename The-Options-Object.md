@@ -34,6 +34,7 @@ function Options() {
 ````
 
 **Object Elements**
+
 `batch`
 
 
