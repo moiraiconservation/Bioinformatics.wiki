@@ -1,5 +1,1 @@
-The underlying software platform for the Moirai Conservation and Research (MCR) Bioinformatics project currently consists of two main technologies: The Alignment.js and Bioactions.js frameworks.  Both run client-side through JavaScript and interact with corresponding server-side PHP for both server file and MySQL database access.
 
-The Alignment.js framework encapsulates bioinformatics algorithms associated with sequence alignment and homology detection, such as global and local dynamic programming alignment and BLAST searches and is designed to run as a JavaScript web worker with multithreading support.  Bioactions.js is designed to handle simplified user interaction and come complete with existing support for importing sequence files directly from the National Center for Biotechnology Information (NCBI).  Bioactions.js is designed to be customizable and extendable, with support for creating custom GUI skins.
-
-Work is underway on an extended software toolset, and a standalone Electron.js-based desktop application for running distributed bioinformatics tasks.
