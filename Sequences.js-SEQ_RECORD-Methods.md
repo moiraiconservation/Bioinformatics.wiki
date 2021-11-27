@@ -78,6 +78,101 @@ Returns the value (string, number, etc.) of the specified element.
 
 ---
 
+## Method: get_accession
+
+### Description
+Returns the accession associated with the sequence (if any).
+
+### Syntax
+`.get_accession()`
+
+### Parameters
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|None      |None  |None         |
+
+### Returns
+Returns the accession (in string form).
+
+---
+
+## Method: get_database
+
+### Description
+Returns the database information associated with the sequence (if any).
+
+### Syntax
+`.get_database()`
+
+### Parameters
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|None      |None  |None         |
+
+### Returns
+Returns the associated database information (in string form).
+
+---
+
+## Method: get_gene_name
+
+### Description
+Returns the gene name associated with the sequence (if any).
+
+### Syntax
+`.get_gene_name()`
+
+### Parameters
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|None      |None  |None         |
+
+### Returns
+Returns the associated gene name (in string form).
+
+---
+
+## Method: get_location
+
+### Description
+Returns the location information associated with the sequence (if any). This information is meant to represent the subcellular, or tissue-level, location where the gene is expressed.
+
+### Syntax
+`.get_location()`
+
+### Parameters
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|None      |None  |None         |
+
+### Returns
+Returns the associated location information (in string form).
+
+---
+
+## Method: get_organism_name
+
+### Description
+Returns the name of the originating organism associated with the sequence (if any).
+
+### Syntax
+`.get_organism_name()`
+
+### Parameters
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|None      |None  |None         |
+
+### Returns
+Returns the name of the originating organism associated with the sequence (in string form)
+
+---
+
 ## Method: get_phylip_accession
 
 ### Description
@@ -132,6 +227,82 @@ Returns a 10-character representation of the protein ID that is compatible with 
 
 ### Returns
 Returns a 10-character string representation of the protein ID that is compatible with the PHYLIP file format.
+
+---
+
+## Method: get_protein_name
+
+### Description
+Returns the protein name associated with the sequence (if any).
+
+### Syntax
+`.get_protein_name()`
+
+### Parameters
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|None      |None  |None         |
+
+### Returns
+Returns the associated protein name (in string form).
+
+---
+
+## Method: get_sequence_name
+
+### Description
+Returns the sequence name associated with the sequence (if any).
+
+### Syntax
+`.get_sequence_name()`
+
+### Parameters
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|None      |None  |None         |
+
+### Returns
+Returns the associated sequence name (in string form).
+
+---
+
+## Method: get_sequence_type
+
+### Description
+Returns the sequence type information associated with the sequence (if any). Expected sequence types include the following: "amino acids", "nucleotides", or "unknown".
+
+### Syntax
+`.get_sequence_type()`
+
+### Parameters
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|None      |None  |None         |
+
+### Returns
+Returns the associated sequence type information (in string form).
+
+---
+
+## Method: get_status
+
+### Description
+Returns the sequence type information associated with the sequence status (if any). Expected sequence status values include the following: "hypothetical protein", "low quality", "partial", or "probable".
+
+### Syntax
+`.get_status()`
+
+### Parameters
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|None      |None  |None         |
+
+### Returns
+Returns the associated sequence status information (in string form).
 
 ---
 
