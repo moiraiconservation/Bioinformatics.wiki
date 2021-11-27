@@ -72,7 +72,7 @@ this.info = new SEQ_INFO();
 ```
 
 ### Methods
-See `SEQ_RECORD` Methods page.
+[See `SEQ_RECORD` Methods page.](sequences.js_SEQ_RECORD_methods.md)
 
 
 ___
