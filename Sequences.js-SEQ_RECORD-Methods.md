@@ -174,3 +174,29 @@ Returns the length of the longest series of gap characters in the sequence. For 
 Returns a number representing the length of the longest series of gap characters.
 
 ---
+
+## Method: mask_low_complexity
+
+### Description
+Biological sequences often contain many regions with biased or limited character distributions. For example, when comparing the following two sequences:
+
+Sequence A: `AAAAAAAAAA`
+
+Sequence B: `ACGTACGAGT`
+
+Sequence A represents a lower degree of complexity than Sequence B, as determined by properties such as possessing a smaller alphabet (only the character "A") and having only one possible way of arranging a sequence of 10 characters from that alphabet. As a general principle, low complexity regions tend to contain less biologically functional information than higher complexity regions. Furthermore, due to their high frequency of occurrence, low complexity regions often produce many spurious (false positive) results from sequence search and matching algorithms, such as BLAST. This method finds and masks regions of low complexity in the `sequence` element of the parent SEQ_RECORD object. Soft masking is employed, which means that masked characters are replaced with their lowercase equivalent, making them invisible to case-sensitive algorithms, but leaving them recoverable by conversion back to uppercase. The exact algorithm used for finding and masking low complexity regions depends on the type of sequence contained in the `SEQ_RECORD` object (as identified in the `info.seq_type` element). Amino acid sequences use the SEG algorithm, whereas nucleotide sequences use the SDUST algorithm. For more information regarding each algorithm, see the `seg` and `sdust` methods below. This choice of algorithm based on sequence type is meant to mimic the low complexity masking system used by NCBI BLAST.
+
+### Syntax
+`.mask_low_complexity(options)`
+
+### Parameters
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|options   |object|If included, the options object should contain specific elements intended for influencing the behavior of either the `seg` or `sdust` methods.  See the `seg` and `sdust` methods below for more information regarding the possible elements. If no `options` argument is provided, then the algorithm defaults are used for either method. |
+
+### Returns
+None.  This method alters the `sequence` element of the parent `SEQ_RECORD` object.
+
+---
+
