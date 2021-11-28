@@ -454,9 +454,9 @@ None.  This method finds and masks regions of low complexity found in the `seque
 __Description__\
 Finds and masks regions of low complexity found in the `sequence` element of the parent `SEQ_RECORD` object. (For a short discussion of *low complexity*, see the `mask_low_complexity` method above.) The `seg` method uses soft-masking, which means that masked characters are replaced with their lowercase equivalent, making them invisible to case-sensitive algorithms, but leaving them recoverable by conversion back to uppercase. The `seg` method is intended for use with amino acid sequences, but can be used on any type of sequence information. For a complete description of the SEG algorithm, see the following:
 
->Wootton, J. C., & Federhen, S. (1993). [Statistics of local complexity in amino acid sequences and sequence databases.](https://www.sciencedirect.com/science/article/abs/pii/009784859385006X){:target="_blank"} Computers & chemistry, 17(2), 149-163.
+>Wootton, J. C., & Federhen, S. (1993). [Statistics of local complexity in amino acid sequences and sequence databases.](https://www.sciencedirect.com/science/article/abs/pii/009784859385006X) Computers & chemistry, 17(2), 149-163.
 >
->Wootton, J. C., & Federhen, S. (1996). [Analysis of compositionally biased regions in sequence databases.](https://www.sciencedirect.com/science/article/abs/pii/S0076687996660352){:target="_blank"} In Methods in enzymology (Vol. 266, pp. 554-571). Academic Press.
+>Wootton, J. C., & Federhen, S. (1996). [Analysis of compositionally biased regions in sequence databases.](https://www.sciencedirect.com/science/article/abs/pii/S0076687996660352) In Methods in enzymology (Vol. 266, pp. 554-571). Academic Press.
 
 __Syntax__\
 `.seg(options)`
