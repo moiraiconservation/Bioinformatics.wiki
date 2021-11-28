@@ -2,7 +2,6 @@ __Moirai Conservation and Research__ is producing a general purpose set of JavaS
 
 Please refer to the [sequences.js wiki page](Sequences.js) for more information.
 
-__Current "To-Do List"__
 - [x] sequences.js Wiki
 - [x] sequences.js SEQ_RECORD Methods Wiki
 - [ ] sequences.js SEQUENCES Methods Wiki
