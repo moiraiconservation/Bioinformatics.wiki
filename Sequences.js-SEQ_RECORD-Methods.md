@@ -677,7 +677,7 @@ Returns a string containing a FASTA formatted version of the sequence record.
 
 ---
 
-### Method: to_uppercase
+## Method: to_uppercase
 
 __Description__\
 Converts the `sequence` element of the parent `SEQ_RECORD` object to an all uppercase string. (Identical to the `unmask` method detailed below.)
@@ -696,7 +696,7 @@ None.
 
 ---
 
-### Method: unmask
+## Method: unmask
 
 __Description__\
 Converts the `sequence` element of the parent `SEQ_RECORD` object to an all uppercase string. (Identical to the `to_uppercase` method detailed above.) The name of this method is meant to represent the ability to reverse the effect of the `mask_low_complexity`, `sdust`, and `seg` masking methods (detailed above).
