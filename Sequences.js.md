@@ -71,7 +71,7 @@ this.info = new SEQ_INFO();
 ```
 
 __Methods__\
-[See `SEQ_RECORD` Methods page.](Sequences.js-SEQ_RECORD-Methods)
+[See SEQ_RECORD Methods page.](Sequences.js-SEQ_RECORD-Methods)
 
 
 ___
@@ -92,4 +92,4 @@ this.cargo = [];
 ```
 
 __Methods__\
-See `SEQUENCES` Methods page.
+[See SEQUENCES Methods page.](sequences.js-SEQUENCES-Methods)
