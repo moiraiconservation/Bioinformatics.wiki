@@ -494,3 +494,221 @@ None.
 ## Method: set_accession
 
 __Description__\
+Sets the `accession` element of the `info` object to the specified value.  The `defline` element of `SEQ_RECORD` is automatically rebuilt using the new information during the call to this method.
+
+__Syntax__\
+`.set_accession(value)`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|value     |string|A string containing the new accession for the sequence. |
+
+__Returns__\
+None.
+
+---
+
+## Method: set_database
+
+__Description__\
+Sets the `database` element of the `info` object to the specified value.  The `defline` element of `SEQ_RECORD` is automatically rebuilt using the new information during the call to this method.
+
+__Syntax__\
+`.set_database(value)`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|value     |string|A string containing the new database information for the sequence. |
+
+__Returns__\
+None.
+
+---
+
+## Method: set_gene_name
+
+__Description__\
+Sets the `gene` element of the `info` object to the specified value. The `defline` element of `SEQ_RECORD` is automatically rebuilt using the new information during the call to this method.
+
+__Syntax__\
+`.set_gene_name(value)`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|value     |string|A string containing the new gene name for the sequence. |
+
+__Returns__\
+None.
+
+---
+
+## Method: set_location
+
+__Description__\
+Sets the `location` element of the `info` object to the specified value. This information is meant to represent the subcellular, or tissue-level, location where the gene is expressed. The `defline` element of `SEQ_RECORD` is automatically rebuilt using the new information during the call to this method.
+
+__Syntax__\
+`.set_location(value)`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|value     |string|A string containing the new location information for the sequence. |
+
+__Returns__\
+None.
+
+---
+## Method: set_organism_name
+
+__Description__\
+Sets the `organism` element of the `info` object to the specified value.  The `defline` element of `SEQ_RECORD` is automatically rebuilt using the new information during the call to this method.
+
+__Syntax__\
+`.set_organism_name(value)`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|value     |string|A string containing the new organism name for the sequence. |
+
+__Returns__\
+None.
+
+---
+## Method: set_protein_name
+
+__Description__\
+Sets the `protein` element of the `info` object to the specified value.  The `defline` element of `SEQ_RECORD` is automatically rebuilt using the new information during the call to this method.
+
+__Syntax__\
+`.set_protein_name(value)`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|value     |string|A string containing the new protein name for the sequence. |
+
+__Returns__\
+None.
+
+---
+## Method: set_sequence_name
+
+__Description__\
+Sets the `seq_name` element of the `info` object to the specified value.  The `defline` element of `SEQ_RECORD` is automatically rebuilt using the new information during the call to this method.
+
+__Syntax__\
+`.set_sequence_name(value)`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|value     |string|A string containing the new sequence name for the sequence. |
+
+__Returns__\
+None.
+
+---
+
+## Method: set_sequence_type
+
+__Description__\
+Sets the `seq_type` element of the `info` object to the specified value.  The `defline` element of `SEQ_RECORD` is automatically rebuilt using the new information during the call to this method. Expected sequence types include the following: "amino acids", "nucleotides", or "unknown".
+
+__Syntax__\
+`.set_seq_type(value)`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|value     |string|A string containing the new sequence type information for the sequence. |
+
+__Returns__\
+None.
+
+---
+## Method: set_status
+
+__Description__\
+Sets the `status` element of the `info` object to the specified value.  The `defline` element of `SEQ_RECORD` is automatically rebuilt using the new information during the call to this method. Expected sequence status values include the following: "hypothetical protein", "low quality", "partial", or "probable".
+
+__Syntax__\
+`.set_status(value)`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|value     |string|A string containing the new status information for the sequence. |
+
+__Returns__\
+None.
+
+---
+
+## Method: to_fasta
+
+__Description__\
+Returns a string containing a FASTA formatted version of the sequence record.
+
+__Syntax__\
+`.to_fasta(options)`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|options   |object|If the `phylip_defline` element of the `options` parameter is set to `true`, then the string is constructed with a PHYLIP-compatible defline. |
+
+__Returns__\
+Returns a string containing a FASTA formatted version of the sequence record.
+
+---
+
+### Method: to_uppercase
+
+__Description__\
+Converts the `sequence` element of the parent `SEQ_RECORD` object to an all uppercase string. (Identical to the `unmask` method detailed below.)
+
+__Syntax__\
+`.to_uppercase()`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|None      |None  |None         |
+
+__Returns__\
+None.
+
+---
+
+### Method: unmask
+
+__Description__\
+Converts the `sequence` element of the parent `SEQ_RECORD` object to an all uppercase string. (Identical to the `to_uppercase` method detailed above.) The name of this method is meant to represent the ability to reverse the effect of the `mask_low_complexity`, `sdust`, and `seg` masking methods (detailed above).
+
+__Syntax__\
+`.unmask()`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|None      |None  |None         |
+
+__Returns__\
+None.
