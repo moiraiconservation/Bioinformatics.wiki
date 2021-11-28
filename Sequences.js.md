@@ -12,11 +12,11 @@ ___
 
 ## SEQ_INFO Object
 
-### Description
+__Description__\
 
 The `SEQ_RECORD` object is meant as a standardized holder of common additional information associated with biological sequences. This object is one of the three standard elements found within a `SEQUENCES` object.  Furthermore, when sequence data is loaded into a `SEQUENCES` object, the loading functions are able to automatically populate many of the `SEQ_INFO` elements.
 
-### Elements
+__Elements__
 |Element      |Type   |Default    | Description                                             |
 |-------------|-------|-----------|---------------------------------------------------------|
 |accession    |string |           |An unique identifier given to the sequence.              |
@@ -32,7 +32,7 @@ The `SEQ_RECORD` object is meant as a standardized holder of common additional i
 |status       |string |           |The sequence status (e.g., partial).                     |
 
 
-### Element Declarations
+__Element Declarations__\
 ``` JavaScript
 this.accession = '';
 this.concatenated = [];
@@ -47,31 +47,31 @@ this.seq_type = 'unknown';
 this.status = '';
 ```
 
-### Methods
+__Methods__\
 None.
 
 ___
 
 ## SEQ_RECORD Object
 
-### Description
+__Description__\
 The `SEQ_RECORD` object is designed to hold a single biological sequence, along with any additional associated information.
 
-### Elements
+__Elements__
 |Element      |Type     |Default    | Description                           |
 |-------------|---------|-----------|---------------------------------------|
 |sequence     |string   |           |The biological sequence.               |
 |defline      |string   |           |A one-line description of the sequence. This description may also contain information such as an accession or ID code, a gene and/or protein name, the originating organism, etc.  Multiple descriptions can be concatenated into one string by prefixing each new description with the characters `^A`.|
 |info         |SEQ_INFO |           |Additional information associated with the biological sequence.|
 
-### Element Declarations
+__Element Declarations__\
 ``` JavaScript
 this.defline = '';
 this.sequence = '';
 this.info = new SEQ_INFO();
 ```
 
-### Methods
+__Methods__\
 [See `SEQ_RECORD` Methods page.](Sequences.js-SEQ_RECORD-Methods)
 
 
@@ -79,18 +79,18 @@ ___
 
 ## SEQUENCES Object
 
-### Description
+__Description__\
 The `SEQUENCES' object can hold one or more biological sequences.  Each sequence is stored in a `SEQ_RECORD` object, and placed in an array named `cargo`.  The `SEQUENCES` object also provides methods for loading, saving, searching, and manipulating sequences.
 
-### Elements
+__Elements__
 |Element|Type |Default|Description                     |
 |-------|-----|-------|--------------------------------|
 |cargo  |array|       |An array of SEQ_RECORD objects. |
 
-### Element Declarations
+__Element Declarations__\
 ``` JavaScript
 this.cargo = [];
 ```
 
-### Methods
+__Methods__\
 See `SEQUENCES` Methods page.
