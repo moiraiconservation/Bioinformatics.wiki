@@ -13,7 +13,6 @@ ___
 ## SEQ_INFO Object
 
 __Description__\
-
 The `SEQ_RECORD` object is meant as a standardized holder of common additional information associated with biological sequences. This object is one of the three standard elements found within a `SEQUENCES` object.  Furthermore, when sequence data is loaded into a `SEQUENCES` object, the loading functions are able to automatically populate many of the `SEQ_INFO` elements.
 
 __Elements__
@@ -32,7 +31,7 @@ __Elements__
 |status       |string |           |The sequence status (e.g., partial).                     |
 
 
-__Element Declarations__\
+__Element Declarations__
 ``` JavaScript
 this.accession = '';
 this.concatenated = [];
@@ -64,7 +63,7 @@ __Elements__
 |defline      |string   |           |A one-line description of the sequence. This description may also contain information such as an accession or ID code, a gene and/or protein name, the originating organism, etc.  Multiple descriptions can be concatenated into one string by prefixing each new description with the characters `^A`.|
 |info         |SEQ_INFO |           |Additional information associated with the biological sequence.|
 
-__Element Declarations__\
+__Element Declarations__
 ``` JavaScript
 this.defline = '';
 this.sequence = '';
@@ -87,7 +86,7 @@ __Elements__
 |-------|-----|-------|--------------------------------|
 |cargo  |array|       |An array of SEQ_RECORD objects. |
 
-__Element Declarations__\
+__Element Declarations__
 ``` JavaScript
 this.cargo = [];
 ```
