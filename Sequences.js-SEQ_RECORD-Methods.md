@@ -4,19 +4,19 @@
 
 ## Method: alphabet
 
-### Description
+__Description:__\
 Returns an array of unique characters found in the `sequence` element of the `SEQ_RECORD` object. For example, if the `sequence` element contains the following string: "AAACGGGT" then the `.alphabet` method will return the following array: ["A", "C", "G", "T"].
 
-### Syntax
+__Syntax__\
 `.alphabet()`
 
-### Parameters
+__Parameters__\
 
 |Parameter |Type  | Description |
 |----------|------|-------------|
 |None      |None  |None         |
 
-### Returns
+__Returns__\
 Returns an array of unique characters.
 
 ---
