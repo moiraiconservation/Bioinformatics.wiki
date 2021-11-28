@@ -4,10 +4,12 @@
 
 ## Method: add
 
-__Description__\
+__Description__
+
 Adds a new sequence record to the parent object. More specifically, this method appends a `SEQ_RECORD` object onto the `cargo` array element of the parent object.
 
-__Syntax__\
+__Syntax__
+
 `.add(record)`
 
 __Parameters__
@@ -16,17 +18,22 @@ __Parameters__
 |----------|----------|-------------|
 |Record    |SEQ_RECORD|A sequence record (`SEQ_RECORD` object) to be added to the `cargo` array element. |
 
-__Returns__\
-None.
+__Returns__
+
+|Type  | Description |
+|------|-------------|
+|None  |None         |
 
 ---
 
 ## Method: clear
 
-__Description__\
+__Description__
+
 Sets the `cargo` element of the parent object to an empty array.
 
-__Syntax__\
+__Syntax__
+
 `.clear()`
 
 __Parameters__
@@ -35,17 +42,22 @@ __Parameters__
 |----------|------|-------------|
 |None      |None  |None         |
 
-__Returns__\
-None.
+__Returns__
+
+|Type  | Description |
+|------|-------------|
+|None  |None         |
 
 ---
 
 ## Method: clone
 
-__Description__\
-Creates and returns a clone of the `cargo` array (the array of `SEQ_RECORD` objects).  The clone is "by value" and not "by reference" so that later changes to the elements of the returned clone will not affect the original object.
+__Description__
 
-__Syntax__\
+Creates and returns a clone of the parent object.  The clone is "by value" and not "by reference" so that later changes to the elements of the returned clone will not affect the original object.
+
+__Syntax__
+
 `.clone()`
 
 __Parameters__
@@ -54,6 +66,251 @@ __Parameters__
 |----------|------|-------------|
 |None      |None  |None         |
 
-__Returns__\
-Returns a clone of the `cargo` array.
+__Returns__
 
+|Type | Description                                  |
+|-----|----------------------------------------------|
+|SEQUENCES|A clone of the parent `SEQUENCES` object. |
+
+---
+
+## Method: clone_cargo
+
+__Description__
+
+Creates and returns a clone of the `cargo` array (the array of `SEQ_RECORD` objects).  The clone is "by value" and not "by reference" so that later changes to the elements of the returned clone will not affect the original object.
+
+__Syntax__
+
+`.clone_cargo()`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|None      |None  |None         |
+
+__Returns__
+
+|Type | Description                  |
+|-----|------------------------------|
+|array|A clone of the `cargo` array. |
+
+---
+
+## Method: create_file_name
+
+__Description__
+
+Creates and returns an appropriate default file name that can be used for saving the information contained in the parent object to the disk. This method uses the organism name as the starting point (the organism name found most frequently among the sequence records), and then removes any illegal or non-printable characters. If the most frequent organism name cannot be determined, then the word "sequences" will be used as the file name. The returned file name will have a `.txt` extension if no `format` argument is supplied.
+
+__Syntax__
+
+`.create_file_name(format)`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|format    |string|A string indicating the intended file format, and used for selecting the correct file extension to add to the created file name. Current options are as follows: `"fasta"`. |
+
+__Returns__
+
+|Type  | Description                                               |
+|------|-----------------------------------------------------------|
+|string|A string containing a default file name for the sequences. |
+
+---
+
+## Method: delete_by
+
+__Description__
+
+Deletes sequence records from the parent object based on the supplied arguments. This methd examines each sequence record (`SEQ_RECORD` object in the `cargo` element of the parent object) and deletes any sequence record where `.info[parameter] === filter`.
+
+__Syntax__
+
+`.delete_by(parameter, filter)`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|parameter |string|The name of the element within the `SEQ_INFO` object of each sequence record (`SEQ_RECORD` object) that is to be tested. |
+|filter    |string, number, or array |If _filter_ is either a string or a number, then the method deletes any sequence record (`SEQ_RECORD` object in the `cargo` element) where `.info[parameter] === filter`. If _filter_ is an array, then the method iteratively calls itself using each element of the array as the argument for the _filter_ parameter. |
+
+__Returns__
+
+|Type  | Description |
+|------|-------------|
+|None  |None         |
+
+---
+
+## Method: delete_by_accession
+
+__Description__
+
+Deletes any sequence record (`SEQ_RECORD` object in the `cargo` element of the parent object) where the accession is equal to the _filter_ parameter.
+
+__Syntax__
+
+`.delete_by_accession(filter)`
+
+__Parameters__
+
+|Parameter |Type  | Description                                                          |
+|----------|------|----------------------------------------------------------------------|
+|filter    |string|The accession to be tested against for deletion of a sequence record. |
+
+__Returns__
+
+|Type  | Description |
+|------|-------------|
+|None  |None         |
+
+---
+
+## Method: delete_by_database
+
+__Description__
+
+Deletes any sequence record (`SEQ_RECORD` object in the `cargo` element of the parent object) where the database information is equal to the _filter_ parameter.
+
+__Syntax__
+
+`.delete_by_database(filter)`
+
+__Parameters__
+
+|Parameter |Type  | Description                                                                     |
+|----------|------|---------------------------------------------------------------------------------|
+|filter    |string|The database information to be tested against for deletion of a sequence record. |
+
+__Returns__
+
+|Type  | Description |
+|------|-------------|
+|None  |None         |
+
+---
+
+## Method: delete_by_exception
+
+__Description__
+
+Deletes any sequence record (`SEQ_RECORD` object in the `cargo` element of the parent object) where the exception information is equal to the _filter_ parameter. Note: `exception` is an optional (not always present) element of the `SEQ_INFO` object.  it is included only if an "exception" parameter is present in the defline of an NCBI-style FASTA file when the sequence information is loaded using the `load_fasta_file` method.
+
+__Syntax__
+
+`.delete_by_exception(filter)`
+
+__Parameters__
+
+|Parameter |Type  | Description                                                          |
+|----------|------|----------------------------------------------------------------------------------|
+|filter    |string|The exception information to be tested against for deletion of a sequence record. |
+
+__Returns__
+
+|Type  | Description |
+|------|-------------|
+|None  |None         |
+
+---
+
+## Method: delete_by_gene_name
+
+__Description__
+
+Deletes any sequence record (`SEQ_RECORD` object in the `cargo` element of the parent object) where the gene name is equal to the _filter_ parameter.
+
+__Syntax__
+
+`.delete_by_gene_name(filter)`
+
+__Parameters__
+
+|Parameter |Type  | Description                                                          |
+|----------|------|----------------------------------------------------------------------|
+|filter    |string|The gene name to be tested against for deletion of a sequence record. |
+
+__Returns__
+
+|Type  | Description |
+|------|-------------|
+|None  |None         |
+
+---
+
+## Method: delete_by_location
+
+__Description__
+
+Deletes any sequence record (`SEQ_RECORD` object in the `cargo` element of the parent object) where the location information is equal to the _filter_ parameter. The location information is meant to represent the subcellular, or tissue-level, location where the gene is expressed.
+
+__Syntax__
+
+`.delete_by_location(filter)`
+
+__Parameters__
+
+|Parameter |Type  | Description                                                                     |
+|----------|------|---------------------------------------------------------------------------------|
+|filter    |string|The location information to be tested against for deletion of a sequence record. |
+
+__Returns__
+
+|Type  | Description |
+|------|-------------|
+|None  |None         |
+
+---
+
+## Method: delete_by_organism_name
+
+__Description__
+
+Deletes any sequence record (`SEQ_RECORD` object in the `cargo` element of the parent object) where the organism name is equal to the _filter_ parameter.
+
+__Syntax__
+
+`.delete_by_organism_name(filter)`
+
+__Parameters__
+
+|Parameter |Type  | Description                                                          |
+|----------|------|----------------------------------------------------------------------|
+|filter    |string|The organism name to be tested against for deletion of a sequence record. |
+
+__Returns__
+
+|Type  | Description |
+|------|-------------|
+|None  |None         |
+
+---
+
+## Method: delete_by_preotei_id
+
+__Description__
+
+Deletes any sequence record (`SEQ_RECORD` object in the `cargo` element of the parent object) where the protein ID is equal to the _filter_ parameter.
+
+__Syntax__
+
+`.delete_by_protein_id(filter)`
+
+__Parameters__
+
+|Parameter |Type  | Description                                                          |
+|----------|------|----------------------------------------------------------------------|
+|filter    |string|The protein ID to be tested against for deletion of a sequence record. |
+
+__Returns__
+
+|Type  | Description |
+|------|-------------|
+|None  |None         |
+
+---

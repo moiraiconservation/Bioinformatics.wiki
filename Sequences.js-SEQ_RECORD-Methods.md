@@ -72,7 +72,7 @@ __Parameters__
 
 |Parameter |Type  | Description |
 |----------|------|-------------|
-|format    |string|A string indicating the intended file format, and used for selecting the correct file extension to add to the created file name. Current options include: `"fasta"` and `"phylip"`. |
+|format    |string|A string indicating the intended file format, and used for selecting the correct file extension to add to the created file name. Current options are as follows: `"fasta"`. |
 
 __Returns__
 
