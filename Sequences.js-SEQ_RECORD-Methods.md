@@ -10,7 +10,7 @@ Returns an array of unique characters found in the `sequence` element of the `SE
 __Syntax__\
 `.alphabet()`
 
-__Parameters__\
+__Parameters__
 
 |Parameter |Type  | Description |
 |----------|------|-------------|
@@ -29,7 +29,7 @@ Creates and returns a clone of the `SEQ_RECORD` object.  The clone is "by value"
 __Syntax__\
 `.clone()`
 
-__Parameters__\
+__Parameters__
 
 |Parameter |Type  | Description |
 |----------|------|-------------|
@@ -48,7 +48,7 @@ Creates and returns an appropriate default file name that can be used for saving
 __Syntax__\
 `.create_file_name(format)`
 
-__Parameters__\
+__Parameters__
 
 |Parameter |Type  | Description |
 |----------|------|-------------|
@@ -67,7 +67,7 @@ Returns the value of the indicated element of the `info` object of the parent `S
 __Syntax__\
 `.get(parameter)`
 
-__Parameters__\
+__Parameters__
 
 |Parameter |Type  | Description |
 |----------|------|-------------|
@@ -86,7 +86,7 @@ Returns the accession associated with the sequence (if any).
 __Syntax__\
 `.get_accession()`
 
-__Parameters__\
+__Parameters__
 
 |Parameter |Type  | Description |
 |----------|------|-------------|
@@ -105,7 +105,7 @@ Returns the database information associated with the sequence (if any).
 __Syntax__\
 `.get_database()`
 
-__Parameters__\
+__Parameters__
 
 |Parameter |Type  | Description |
 |----------|------|-------------|
@@ -124,7 +124,7 @@ Returns the gene name associated with the sequence (if any).
 __Syntax__\
 `.get_gene_name()`
 
-__Parameters__\
+__Parameters__
 
 |Parameter |Type  | Description |
 |----------|------|-------------|
@@ -143,7 +143,7 @@ Returns the location information associated with the sequence (if any). This inf
 __Syntax__\
 `.get_location()`
 
-__Parameters__\
+__Parameters__
 
 |Parameter |Type  | Description |
 |----------|------|-------------|
@@ -162,7 +162,7 @@ Returns the name of the originating organism associated with the sequence (if an
 __Syntax__\
 `.get_organism_name()`
 
-__Parameters__\
+__Parameters__
 
 |Parameter |Type  | Description |
 |----------|------|-------------|
@@ -181,7 +181,7 @@ Returns a 10-character representation of the sequence accession that is compatib
 __Syntax__\
 `.get_phylip_accession()`
 
-__Parameters__\
+__Parameters__
 
 |Parameter |Type  | Description |
 |----------|------|-------------|
@@ -200,7 +200,7 @@ Returns a 10-character representation of the abbreviated organism name that is c
 __Syntax__\
 `.get_phylip_organism_name()`
 
-__Parameters__\
+__Parameters__
 
 |Parameter |Type  | Description |
 |----------|------|-------------|
@@ -219,7 +219,7 @@ Returns a 10-character representation of the protein ID that is compatible with 
 __Syntax__\
 `.get_phylip_protein_id()`
 
-__Parameters__\
+__Parameters__
 
 |Parameter |Type  | Description |
 |----------|------|-------------|
@@ -238,7 +238,7 @@ Returns the protein name associated with the sequence (if any).
 __Syntax__\
 `.get_protein_name()`
 
-__Parameters__\
+__Parameters__
 
 |Parameter |Type  | Description |
 |----------|------|-------------|
@@ -257,7 +257,7 @@ Returns the sequence name associated with the sequence (if any).
 __Syntax__\
 `.get_sequence_name()`
 
-__Parameters__\
+__Parameters__
 
 |Parameter |Type  | Description |
 |----------|------|-------------|
@@ -276,7 +276,7 @@ Returns the sequence type information associated with the sequence (if any). Exp
 __Syntax__\
 `.get_sequence_type()`
 
-__Parameters__\
+__Parameters__
 
 |Parameter |Type  | Description |
 |----------|------|-------------|
@@ -295,7 +295,7 @@ Returns the sequence type information associated with the sequence status (if an
 __Syntax__\
 `.get_status()`
 
-__Parameters__\
+__Parameters__
 
 |Parameter |Type  | Description |
 |----------|------|-------------|
@@ -314,7 +314,7 @@ Breaks the sequence into "words" (substrings of a constant length) and returns t
 __Syntax__\
 `.get_unique_words(word_size)`
 
-__Parameters__\
+__Parameters__
 
 |Parameter |Type  | Description |
 |----------|------|-------------|
@@ -333,7 +333,7 @@ Breaks the sequence into "words" (substrings of a constant length) and returns t
 __Syntax__\
 `.get_words(word_size)`
 
-__Parameters__\
+__Parameters__
 
 |Parameter |Type  | Description |
 |----------|------|-------------|
@@ -354,7 +354,7 @@ Returns the length of the longest series of gap characters in the sequence. For 
 __Syntax__\
 `.longest_gap()`
 
-__Parameters__\
+__Parameters__
 
 |Parameter |Type  | Description |
 |----------|------|-------------|
@@ -379,7 +379,7 @@ Sequence A represents a lower degree of complexity than Sequence B, as determine
 __Syntax__\
 `.mask_low_complexity(options)`
 
-__Parameters__\
+__Parameters__
 
 |Parameter |Type  | Description |
 |----------|------|-------------|
@@ -398,7 +398,7 @@ Returns a number representing the total number of gap characters ("-") found in 
 __Syntax__\
 `.number_of_gaps()`
 
-__Parameters__\
+__Parameters__
 
 |Parameter |Type  | Description |
 |----------|------|-------------|
@@ -417,7 +417,7 @@ Saves the sequence and associated information as a local FASTA file.
 __Syntax__\
 `.save_as_fasta(options)`
 
-__Parameters__\
+__Parameters__
 
 |Parameter |Type  | Description |
 |----------|------|-------------|
@@ -438,7 +438,7 @@ Finds and masks regions of low complexity found in the `sequence` element of the
 __Syntax__\
 `.sdust(options)`
 
-__Parameters__\
+__Parameters__
 
 |Parameter |Type  | Description |
 |----------|------|-------------|
@@ -461,7 +461,7 @@ Finds and masks regions of low complexity found in the `sequence` element of the
 __Syntax__\
 `.seg(options)`
 
-__Parameters__\
+__Parameters__
 
 |Parameter |Type  | Description |
 |----------|------|-------------|
