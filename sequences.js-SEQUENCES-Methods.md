@@ -199,7 +199,7 @@ __Returns__
 
 __Description__
 
-Deletes any sequence record (`SEQ_RECORD` object in the `cargo` element of the parent object) where the exception information is equal to the _filter_ parameter. Note: `exception` is an optional (not always present) element of the `SEQ_INFO` object.  it is included only if an "exception" parameter is present in the defline of an NCBI-style FASTA file when the sequence information is loaded using the `load_fasta_file` method.
+Deletes any sequence record (`SEQ_RECORD` object in the `cargo` element of the parent object) where the exception information is equal to the _filter_ parameter. Note: `exception` is an optional (not always present) element of the `SEQ_INFO` object.  It is included only if an "exception" parameter is present in the defline of an NCBI-style FASTA file when the sequence information is loaded using the `load_fasta_file` method.
 
 __Syntax__
 
@@ -314,3 +314,124 @@ __Returns__
 |None  |None         |
 
 ---
+
+## Method: delete_by_protein_name
+
+__Description__
+
+Deletes any sequence record (`SEQ_RECORD` object in the `cargo` element of the parent object) where the protein name is equal to the _filter_ parameter.
+
+__Syntax__
+
+`.delete_by_protein_name(filter)`
+
+__Parameters__
+
+|Parameter |Type  | Description                                                           |
+|----------|------|-----------------------------------------------------------------------|
+|filter    |string|The protein name to be tested against for deletion of a sequence record. |
+
+__Returns__
+
+|Type  | Description |
+|------|-------------|
+|None  |None         |
+
+---
+
+## Method: delete_by_pseudogene
+
+__Description__
+
+Deletes any sequence record (`SEQ_RECORD` object in the `cargo` element of the parent object) where the pseudogene or pseudo elements are equal to the _filter_ parameter. Note: `pseudogene` and `pseudo` are optional (not always present) elements of the `SEQ_INFO` object.  These are included only if the "pseudogene" or "pseudo" parameters are present in the defline of an NCBI-style FASTA file when the sequence information is loaded using the `load_fasta_file` method.
+
+__Syntax__
+
+`.delete_by_pseudogene(filter)`
+
+__Parameters__
+
+|Parameter |Type  | Description                                                                                              |
+|----------|------|----------------------------------------------------------------------------------------------------------|
+|filter    |string|The value of the `pseudogene` or `pseudo` element to be tested against for deletion of a sequence record. |
+
+__Returns__
+
+|Type  | Description |
+|------|-------------|
+|None  |None         |
+
+---
+
+## Method: delete_by_sequence_name
+
+__Description__
+
+Deletes any sequence record (`SEQ_RECORD` object in the `cargo` element of the parent object) where the sequence name is equal to the _filter_ parameter.
+
+__Syntax__
+
+`.delete_by_sequence_name(filter)`
+
+__Parameters__
+
+|Parameter |Type  | Description                                                          |
+|----------|------|----------------------------------------------------------------------|
+|filter    |string|The sequence name to be tested against for deletion of a sequence record. |
+
+__Returns__
+
+|Type  | Description |
+|------|-------------|
+|None  |None         |
+
+---
+
+## Method: delete_by_sequence_type
+
+__Description__
+
+Deletes any sequence record (`SEQ_RECORD` object in the `cargo` element of the parent object) where the sequence type is equal to the _filter_ parameter. Expected sequence types include the following: "amino acids", "nucleotides", or "unknown".
+
+__Syntax__
+
+`.delete_by_sequence_type(filter)`
+
+__Parameters__
+
+|Parameter |Type  | Description                                                          |
+|----------|------|----------------------------------------------------------------------|
+|filter    |string|The sequence type to be tested against for deletion of a sequence record. |
+
+__Returns__
+
+|Type  | Description |
+|------|-------------|
+|None  |None         |
+
+---
+
+## Method: delete_by_status
+
+__Description__
+
+Deletes any sequence record (`SEQ_RECORD` object in the `cargo` element of the parent object) where the status is equal to the _filter_ parameter. Expected sequence status values include the following: "hypothetical protein", "low quality", "partial", or "probable".
+
+__Syntax__
+
+`.delete_by_status(filter)`
+
+__Parameters__
+
+|Parameter |Type  | Description                                                          |
+|----------|------|----------------------------------------------------------------------|
+|filter    |string|The status to be tested against for deletion of a sequence record. |
+
+__Returns__
+
+|Type  | Description |
+|------|-------------|
+|None  |None         |
+
+---
+
