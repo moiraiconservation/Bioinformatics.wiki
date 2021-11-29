@@ -291,7 +291,7 @@ __Returns__
 
 ---
 
-## Method: delete_by_preotei_id
+## Method: delete_by_protein_id
 
 __Description__
 
@@ -303,8 +303,8 @@ __Syntax__
 
 __Parameters__
 
-|Parameter |Type  | Description                                                          |
-|----------|------|----------------------------------------------------------------------|
+|Parameter |Type  | Description                                                           |
+|----------|------|-----------------------------------------------------------------------|
 |filter    |string|The protein ID to be tested against for deletion of a sequence record. |
 
 __Returns__
