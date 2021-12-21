@@ -435,3 +435,35 @@ __Returns__
 
 ---
 
+## Method: filter_by
+
+__Description__
+
+Returns a new `SEQUENCES` object containing clones of selected `SEQ_RECORD` objects.  The `SEQ_RECORD` objects are selected if (1) their `SEQ_INFO` element contains the element specified by __parameter__, and (2) that element is equal to __filter__.
+
+In other words, a `SEQ_RECORD` element is selected if:
+
+`.info[parameter] === filter`
+
+Cloning of the `SEQ_RECORD` objects is by value; not by reference.
+
+__Syntax__
+
+`.filter_by(parameter, filter)`
+
+__Parameters__
+
+|Parameter |Type  | Description                                                          |
+|----------|------|----------------------------------------------------------------------|
+|parameter |string|The name of the element to be searched as a criterion for returning a filtered set of sequences.  Specifically, __parameter__ should be the name of an element of the `SEQ_INFO` object. |
+|filter    |string|The status to be tested against for returning a filtered set of sequences.    |
+
+__Returns__
+
+|Type     | Description |
+|---------|-------------|
+|SEQUENCES|A new `SEQUENCES` object containing clones of the `SEQ_RECORD` objects selected by the filtering process. |
+
+---
+
+
