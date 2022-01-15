@@ -456,7 +456,7 @@ __Parameters__
 |Parameter |Type  | Description                                                          |
 |----------|------|----------------------------------------------------------------------|
 |parameter |string|The name of the element to be searched as a criterion for returning a filtered set of sequences.  Specifically, __parameter__ should be the name of an element of the `SEQ_INFO` object. |
-|filter    |string|The status to be tested against for returning a filtered set of sequences.    |
+|filter    |string|The value to be tested against for returning a filtered set of sequences.    |
 
 __Returns__
 
@@ -466,4 +466,291 @@ __Returns__
 
 ---
 
+## Method: filter_by_accession
+
+__Description__
+
+Returns a new `SEQUENCES` object containing clones of selected `SEQ_RECORD` objects.  The `SEQ_RECORD` objects are selected if their associated accession is equal to the supplies `filter` argument.
+
+__Syntax__
+
+`.filter_by_accession(filter)`
+
+__Parameters__
+
+|Parameter |Type  | Description                                                                  |
+|----------|------|------------------------------------------------------------------------------|
+|filter    |string|The accession to be tested against for returning a filtered set of sequences. |
+
+__Returns__
+
+|Type     | Description |
+|---------|-------------|
+|SEQUENCES|A new `SEQUENCES` object containing clones of the `SEQ_RECORD` objects selected by the filtering process. |
+
+---
+
+## Method: filter_by_database
+
+__Description__
+
+Returns a new `SEQUENCES` object containing clones of selected `SEQ_RECORD` objects.  The `SEQ_RECORD` objects are selected if their associated database value is equal to the supplies `filter` argument.
+
+__Syntax__
+
+`.filter_by_database(filter)`
+
+__Parameters__
+
+|Parameter |Type  | Description                                                                       |
+|----------|------|-----------------------------------------------------------------------------------|
+|filter    |string|The database value to be tested against for returning a filtered set of sequences. |
+
+__Returns__
+
+|Type     | Description |
+|---------|-------------|
+|SEQUENCES|A new `SEQUENCES` object containing clones of the `SEQ_RECORD` objects selected by the filtering process. |
+
+---
+
+## Method: filter_by_exception
+
+__Description__
+
+Returns a new `SEQUENCES` object containing clones of selected `SEQ_RECORD` objects.  The `SEQ_RECORD` objects are selected if their associated exception value is equal to the supplies `filter` argument. Note: `exception` is an optional (not always present) element of the `SEQ_INFO` object.  It is included only if an "exception" parameter is present in the defline of an NCBI-style FASTA file when the sequence information is loaded using the `load_fasta_file` method.
+
+__Syntax__
+
+`.filter_by_exception(filter)`
+
+__Parameters__
+
+|Parameter |Type  | Description                                                                       |
+|----------|------|-----------------------------------------------------------------------------------|
+|filter    |string|The exception value to be tested against for returning a filtered set of sequences. |
+
+__Returns__
+
+|Type     | Description |
+|---------|-------------|
+|SEQUENCES|A new `SEQUENCES` object containing clones of the `SEQ_RECORD` objects selected by the filtering process. |
+
+---
+
+## Method: filter_by_location
+
+__Description__
+
+Returns a new `SEQUENCES` object containing clones of selected `SEQ_RECORD` objects.  The `SEQ_RECORD` objects are selected if their associated location value is equal to the supplies `filter` argument.
+
+__Syntax__
+
+`.filter_by_location(filter)`
+
+__Parameters__
+
+|Parameter |Type  | Description                                                                       |
+|----------|------|-----------------------------------------------------------------------------------|
+|filter    |string|The location value to be tested against for returning a filtered set of sequences. |
+
+__Returns__
+
+|Type     | Description |
+|---------|-------------|
+|SEQUENCES|A new `SEQUENCES` object containing clones of the `SEQ_RECORD` objects selected by the filtering process. |
+
+---
+
+## Method: filter_by_gene_name
+
+__Description__
+
+Returns a new `SEQUENCES` object containing clones of selected `SEQ_RECORD` objects.  The `SEQ_RECORD` objects are selected if their associated gene name is equal to the supplies `filter` argument.
+
+__Syntax__
+
+`.filter_by_gene_name(filter)`
+
+__Parameters__
+
+|Parameter |Type  | Description                                                                  |
+|----------|------|------------------------------------------------------------------------------|
+|filter    |string|The gene name to be tested against for returning a filtered set of sequences. |
+
+__Returns__
+
+|Type     | Description |
+|---------|-------------|
+|SEQUENCES|A new `SEQUENCES` object containing clones of the `SEQ_RECORD` objects selected by the filtering process. |
+
+---
+
+## Method: filter_by_organism_name
+
+__Description__
+
+Returns a new `SEQUENCES` object containing clones of selected `SEQ_RECORD` objects.  The `SEQ_RECORD` objects are selected if their associated organism name is equal to the supplies `filter` argument.
+
+__Syntax__
+
+`.filter_by_organism_name(filter)`
+
+__Parameters__
+
+|Parameter |Type  | Description                                                                      |
+|----------|------|----------------------------------------------------------------------------------|
+|filter    |string|The organism name to be tested against for returning a filtered set of sequences. |
+
+__Returns__
+
+|Type     | Description |
+|---------|-------------|
+|SEQUENCES|A new `SEQUENCES` object containing clones of the `SEQ_RECORD` objects selected by the filtering process. |
+
+---
+
+## Method: filter_by_protein_id
+
+__Description__
+
+Returns a new `SEQUENCES` object containing clones of selected `SEQ_RECORD` objects.  The `SEQ_RECORD` objects are selected if their associated protein ID is equal to the supplies `filter` argument.
+
+__Syntax__
+
+`.filter_by_protein_id(filter)`
+
+__Parameters__
+
+|Parameter |Type  | Description                                                                   |
+|----------|------|-------------------------------------------------------------------------------|
+|filter    |string|The protein ID to be tested against for returning a filtered set of sequences. |
+
+__Returns__
+
+|Type     | Description |
+|---------|-------------|
+|SEQUENCES|A new `SEQUENCES` object containing clones of the `SEQ_RECORD` objects selected by the filtering process. |
+
+---
+
+## Method: filter_by_protein_name
+
+__Description__
+
+Returns a new `SEQUENCES` object containing clones of selected `SEQ_RECORD` objects.  The `SEQ_RECORD` objects are selected if their associated protein name is equal to the supplies `filter` argument.
+
+__Syntax__
+
+`.filter_by_protein_name(filter)`
+
+__Parameters__
+
+|Parameter |Type  | Description                                                                     |
+|----------|------|---------------------------------------------------------------------------------|
+|filter    |string|The protein name to be tested against for returning a filtered set of sequences. |
+
+__Returns__
+
+|Type     | Description |
+|---------|-------------|
+|SEQUENCES|A new `SEQUENCES` object containing clones of the `SEQ_RECORD` objects selected by the filtering process. |
+
+---
+
+## Method: filter_by_pseudogene
+
+__Description__
+
+Returns a new `SEQUENCES` object containing clones of selected `SEQ_RECORD` objects.  The `SEQ_RECORD` objects are selected if their associated pseudogene is equal to the supplies `filter` argument. Note: `pseudogene` and `pseudo` are optional (not always present) elements of the `SEQ_INFO` object.  These are included only if the "pseudogene" or "pseudo" parameters are present in the defline of an NCBI-style FASTA file when the sequence information is loaded using the `load_fasta_file` method.
+
+__Syntax__
+
+`.filter_by_pseudogene(filter)`
+
+__Parameters__
+
+|Parameter |Type  | Description                                                                   |
+|----------|------|-------------------------------------------------------------------------------|
+|filter    |string|The pseudogene to be tested against for returning a filtered set of sequences. |
+
+__Returns__
+
+|Type     | Description |
+|---------|-------------|
+|SEQUENCES|A new `SEQUENCES` object containing clones of the `SEQ_RECORD` objects selected by the filtering process. |
+
+---
+
+## Method: filter_by_sequence_name
+
+__Description__
+
+Returns a new `SEQUENCES` object containing clones of selected `SEQ_RECORD` objects.  The `SEQ_RECORD` objects are selected if their associated sequence name is equal to the supplies `filter` argument.
+
+__Syntax__
+
+`.filter_by_sequence_name(filter)`
+
+__Parameters__
+
+|Parameter |Type  | Description                                                                      |
+|----------|------|----------------------------------------------------------------------------------|
+|filter    |string|The sequence name to be tested against for returning a filtered set of sequences. |
+
+__Returns__
+
+|Type     | Description |
+|---------|-------------|
+|SEQUENCES|A new `SEQUENCES` object containing clones of the `SEQ_RECORD` objects selected by the filtering process. |
+
+---
+
+## Method: filter_by_sequence_type
+
+__Description__
+
+Returns a new `SEQUENCES` object containing clones of selected `SEQ_RECORD` objects.  The `SEQ_RECORD` objects are selected if their associated sequence type is equal to the supplies `filter` argument.
+
+__Syntax__
+
+`.filter_by_sequence_type(filter)`
+
+__Parameters__
+
+|Parameter |Type  | Description                                                                      |
+|----------|------|----------------------------------------------------------------------------------|
+|filter    |string|The sequence type to be tested against for returning a filtered set of sequences. |
+
+__Returns__
+
+|Type     | Description |
+|---------|-------------|
+|SEQUENCES|A new `SEQUENCES` object containing clones of the `SEQ_RECORD` objects selected by the filtering process. |
+
+---
+
+## Method: filter_by_status
+
+__Description__
+
+Returns a new `SEQUENCES` object containing clones of selected `SEQ_RECORD` objects.  The `SEQ_RECORD` objects are selected if their associated status is equal to the supplies `filter` argument.
+
+__Syntax__
+
+`.filter_by_status(filter)`
+
+__Parameters__
+
+|Parameter |Type  | Description                                                               |
+|----------|------|---------------------------------------------------------------------------|
+|filter    |string|The status to be tested against for returning a filtered set of sequences. |
+
+__Returns__
+
+|Type     | Description |
+|---------|-------------|
+|SEQUENCES|A new `SEQUENCES` object containing clones of the `SEQ_RECORD` objects selected by the filtering process. |
+
+---
 
