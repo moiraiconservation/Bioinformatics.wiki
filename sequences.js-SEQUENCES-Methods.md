@@ -1066,7 +1066,7 @@ __Returns__
 
 ---
 
-## Method: get_number_sequence_type
+## Method: get_sequence_type
 
 __Description__
 
