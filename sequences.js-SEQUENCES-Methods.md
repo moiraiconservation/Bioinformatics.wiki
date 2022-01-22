@@ -754,3 +754,338 @@ __Returns__
 
 ---
 
+## Method: get_consensus
+
+__Description__
+
+Returns the value of the specified `SEQ_INFO` element that appears within the parent object with the greatest frequency. For example, if the parent `SEQUENCES` object contains 5 sequences, three of which have a `SEQ_INFO.organism` element with the value "unknown", and two of which have a `SEQ_INFO.organism` element with the value "Homo sapiens", calling `.get_consensus("organism")` will return "unknown" since this value appears most often.
+
+__Syntax__
+
+`.get_consensus(parameter)`
+
+__Parameters__
+
+|Parameter |Type  | Description                                       |
+|----------|------|---------------------------------------------------|
+|parameter |string|The name of the `SEQ_INFO` element to be queried.  |
+
+__Returns__
+
+|Type     | Description                                                                                              |
+|---------|----------------------------------------------------------------------------------------------------------|
+|string   |The specified `SEQ_INFO` element value that appears within the parent object with the greatest frequency. |
+
+---
+
+## Method: get_consensus_accession
+
+__Description__
+
+Returns the value of `SEQ_INFO.accession` that appears within the parent object with the greatest frequency. (See the `.get_consensus` method above for more details.)
+
+__Syntax__
+
+`.get_consensus_accession()`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|None      |None  |None         |
+
+__Returns__
+
+|Type     | Description                                                                                      |
+|---------|--------------------------------------------------------------------------------------------------|
+|string   |The `SEQ_INFO.accession` value that appears within the parent object with the greatest frequency. |
+
+---
+
+## Method: get_consensus_database
+
+__Description__
+
+Returns the value of `SEQ_INFO.database` that appears within the parent object with the greatest frequency. (See the `.get_consensus` method above for more details.)
+
+__Syntax__
+
+`.get_consensus_database()`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|None      |None  |None         |
+
+__Returns__
+
+|Type     | Description                                                                                     |
+|---------|-------------------------------------------------------------------------------------------------|
+|string   |The `SEQ_INFO.database` value that appears within the parent object with the greatest frequency. |
+
+---
+
+## Method: get_consensus_exception
+
+__Description__
+
+Returns the value of `SEQ_INFO.exception` that appears within the parent object with the greatest frequency. (See the `.get_consensus` method above for more details.)
+
+__Syntax__
+
+`.get_consensus_exception()`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|None      |None  |None         |
+
+__Returns__
+
+|Type     | Description                                                                                      |
+|---------|--------------------------------------------------------------------------------------------------|
+|string   |The `SEQ_INFO.exception` value that appears within the parent object with the greatest frequency. |
+
+---
+
+## Method: get_consensus_location
+
+__Description__
+
+Returns the value of `SEQ_INFO.location` that appears within the parent object with the greatest frequency. (See the `.get_consensus` method above for more details.)
+
+__Syntax__
+
+`.get_consensus_location()`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|None      |None  |None         |
+
+__Returns__
+
+|Type     | Description                                                                                     |
+|---------|-------------------------------------------------------------------------------------------------|
+|string   |The `SEQ_INFO.location` value that appears within the parent object with the greatest frequency. |
+
+---
+
+## Method: get_consensus_gene_name
+
+__Description__
+
+Returns the value of `SEQ_INFO.gene` that appears within the parent object with the greatest frequency. (See the `.get_consensus` method above for more details.)
+
+__Syntax__
+
+`.get_consensus_gene_name()`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|None      |None  |None         |
+
+__Returns__
+
+|Type     | Description                                                                                 |
+|---------|---------------------------------------------------------------------------------------------|
+|string   |The `SEQ_INFO.gene` value that appears within the parent object with the greatest frequency. |
+
+---
+
+## Method: get_consensus_organism_name
+
+__Description__
+
+Returns the value of `SEQ_INFO.organism` that appears within the parent object with the greatest frequency. (See the `.get_consensus` method above for more details.)
+
+__Syntax__
+
+`.get_consensus_organism_name()`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|None      |None  |None         |
+
+__Returns__
+
+|Type     | Description                                                                                     |
+|---------|-------------------------------------------------------------------------------------------------|
+|string   |The `SEQ_INFO.organism` value that appears within the parent object with the greatest frequency. |
+
+---
+
+## Method: get_consensus_protein_id
+
+__Description__
+
+Returns the value of `SEQ_INFO.protein_id` that appears within the parent object with the greatest frequency. (See the `.get_consensus` method above for more details.)
+
+__Syntax__
+
+`.get_consensus_protein_id()`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|None      |None  |None         |
+
+__Returns__
+
+|Type     | Description                                                                                       |
+|---------|---------------------------------------------------------------------------------------------------|
+|string   |The `SEQ_INFO.protein_id` value that appears within the parent object with the greatest frequency. |
+
+---
+
+## Method: get_consensus_protein_name
+
+__Description__
+
+Returns the value of `SEQ_INFO.protein` that appears within the parent object with the greatest frequency. (See the `.get_consensus` method above for more details.)
+
+__Syntax__
+
+`.get_consensus_protein_name()`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|None      |None  |None         |
+
+__Returns__
+
+|Type     | Description                                                                                    |
+|---------|------------------------------------------------------------------------------------------------|
+|string   |The `SEQ_INFO.protein` value that appears within the parent object with the greatest frequency. |
+
+---
+
+## Method: get_consensus_sequence_name
+
+__Description__
+
+Returns the value of `SEQ_INFO.seq_name` that appears within the parent object with the greatest frequency. (See the `.get_consensus` method above for more details.)
+
+__Syntax__
+
+`.get_consensus_sequence_name()`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|None      |None  |None         |
+
+__Returns__
+
+|Type     | Description                                                                                     |
+|---------|-------------------------------------------------------------------------------------------------|
+|string   |The `SEQ_INFO.seq_name` value that appears within the parent object with the greatest frequency. |
+
+---
+
+## Method: get_consensus_sequence_type
+
+__Description__
+
+Returns the value of `SEQ_INFO.seq_type` that appears within the parent object with the greatest frequency. (See the `.get_consensus` method above for more details.)
+
+__Syntax__
+
+`.get_consensus_sequence_type()`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|None      |None  |None         |
+
+__Returns__
+
+|Type     | Description                                                                                     |
+|---------|-------------------------------------------------------------------------------------------------|
+|string   |The `SEQ_INFO.seq_type` value that appears within the parent object with the greatest frequency. |
+
+---
+
+## Method: get_consensus_status
+
+__Description__
+
+Returns the value of `SEQ_INFO.status` that appears within the parent object with the greatest frequency. (See the `.get_consensus` method above for more details.)
+
+__Syntax__
+
+`.get_consensus_status()`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|None      |None  |None         |
+
+__Returns__
+
+|Type     | Description                                                                                   |
+|---------|-----------------------------------------------------------------------------------------------|
+|string   |The `SEQ_INFO.status` value that appears within the parent object with the greatest frequency. |
+
+---
+
+## Method: get_number_of_records
+
+__Description__
+
+Returns the number of `SEQ_RECORD` objects that appear within the parent object. The returned value is equivalent to `this.cargo.length`.
+
+__Syntax__
+
+`.get_number_of_records()`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|None      |None  |None         |
+
+__Returns__
+
+|Type     | Description                                                             |
+|---------|-------------------------------------------------------------------------|
+|number   |The number of `SEQ_RECORD` objects that appear within the parent object. |
+
+---
+
+## Method: get_number_sequence_type
+
+__Description__
+
+Returns a string indicating the types of sequences found within the parent object.
+
+__Syntax__
+
+`.get_sequence_type()`
+
+__Parameters__
+
+|Parameter |Type  | Description |
+|----------|------|-------------|
+|None      |None  |None         |
+
+__Returns__
+
+|Type     | Description                                                             |
+|---------|-------------------------------------------------------------------------|
+|string   |The method returns either "amino acids", "nucleotides", "mixed" (if more than one type of sequence is found), or "unknown". |
+
+---
